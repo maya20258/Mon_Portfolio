@@ -1,0 +1,165 @@
+/* Reset de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #f8f7ff 0%, #fff5fb 100%);
+  color: #2d1b4e;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* En-tête */
+/* Updated header with purple gradient and enhanced typography */
+header {
+  background: linear-gradient(135deg, #6d28d9 0%, #8b5cf6 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 0;
+  box-shadow: 0 10px 30px rgba(109, 40, 217, 0.2);
+  border-radius: 15px;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+header p {
+  font-size: 1.1em;
+  opacity: 0.95;
+  font-weight: 300;
+}
+
+/* Sections */
+/* Enhanced sections with better shadow and white background */
+section {
+  margin: 40px 0;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(109, 40, 217, 0.08);
+  border-top: 4px solid #8b5cf6;
+}
+
+/* Updated h2 styling with purple colors */
+h2 {
+  color: #6d28d9;
+  margin-bottom: 25px;
+  font-size: 1.9em;
+  border-bottom: 3px solid #a78bfa;
+  padding-bottom: 15px;
+  font-weight: 700;
+}
+
+/* Enhanced photo styling with purple border */
+.photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  float: right;
+  margin-left: 20px;
+  border: 5px solid #8b5cf6;
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+}
+
+/* Projets */
+/* Updated project cards with purple accent */
+.projet {
+  background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%);
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 5px solid #8b5cf6;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.projet:hover {
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.15);
+  transform: translateX(5px);
+}
+
+/* Updated link colors to match purple theme */
+.projet a {
+  color: #6d28d9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.projet a:hover {
+  color: #8b5cf6;
+  text-decoration: underline;
+}
+
+/* Compétences */
+ul {
+  list-style: none;
+}
+
+/* Updated skill badges with purple colors */
+ul li {
+  background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+  color: white;
+  display: inline-block;
+  padding: 10px 18px;
+  margin: 8px;
+  border-radius: 25px;
+  font-size: 0.95em;
+  font-weight: 500;
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+  transition: transform 0.2s ease;
+}
+
+ul li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4);
+}
+
+/* Contact */
+/* Updated contact links to purple */
+#contact a {
+  color: #6d28d9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#contact a:hover {
+  color: #8b5cf6;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .photo {
+    float: none;
+    display: block;
+    margin: 0 auto 20px;
+  }
+
+  header {
+    padding: 40px 20px;
+  }
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  section {
+    padding: 25px;
+  }
+}
